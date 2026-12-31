@@ -65,7 +65,7 @@ function flipTop(column: Card[]): Card[] {
   return column;
 }
 
-function isValidSequence(cards: Card[]): boolean {
+export function isValidSequence(cards: Card[]): boolean {
   return (
     cards.every((card) => card.faceUp) &&
     cards.slice(1).every((card, index) => {
